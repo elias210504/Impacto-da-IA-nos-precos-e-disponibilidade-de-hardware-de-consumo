@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IA x Hardware de Consumo</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">Dashboard acadêmico • Spring Boot</p>
+        <h1 id="page-title">Impacto da IA no Hardware de Consumo</h1>
+        <p id="hypothesis" class="hypothesis"></p>
+        <div class="hero-actions">
+            <a href="#graficos" class="button">Ver gráficos</a>
+            <a href="#fontes" class="button secondary">Fontes</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="cards" class="cards"></section>
+
+    <section id="graficos" class="section">
+        <div class="section-title">
+            <p class="eyebrow">Visualizações essenciais</p>
+            <h2>Preço, estoque e demanda de memória</h2>
+        </div>
+        <div id="charts" class="chart-grid"></div>
+    </section>
+
+    <section class="section two-columns">
+        <div>
+            <p class="eyebrow">Linha do tempo</p>
+            <h2>Como o efeito chega ao consumidor</h2>
+            <div id="timeline" class="timeline"></div>
+        </div>
+        <div>
+            <p class="eyebrow">Conclusão</p>
+            <h2>Resumo para apresentar</h2>
+            <ul id="conclusions" class="conclusions"></ul>
+        </div>
+    </section>
+
+    <section class="section live-box">
+        <div>
+            <p class="eyebrow">Consulta opcional ao vivo</p>
+            <h2>Preço atual no Mercado Livre</h2>
+            <p>Use para mostrar um exemplo do mercado brasileiro no dia da apresentação. Depende de internet no computador onde o Spring Boot estiver rodando.</p>
+        </div>
+        <div class="search-line">
+            <input id="ml-query" value="memoria ddr5 32gb" aria-label="Busca Mercado Livre">
+            <button id="ml-button">Buscar</button>
+        </div>
+        <div id="ml-results" class="results"></div>
+    </section>
+
+    <section id="fontes" class="section sources-section">
+        <p class="eyebrow">Referências</p>
+        <h2>Fontes utilizadas</h2>
+        <div id="sources" class="sources"></div>
+    </section>
+</main>
+
+<footer>
+    <p>Projeto em Spring Boot gerado para apresentação acadêmica.</p>
+</footer>
+
+<script src="/js/charts.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

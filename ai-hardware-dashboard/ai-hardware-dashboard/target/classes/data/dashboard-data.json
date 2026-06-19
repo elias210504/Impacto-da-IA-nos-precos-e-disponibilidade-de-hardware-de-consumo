@@ -1,0 +1,131 @@
+{
+  "title": "Impacto da IA nos preços e disponibilidade de hardware de consumo",
+  "hypothesis": "A expansão acelerada da Inteligência Artificial redireciona a produção global de memória e armazenamento para datacenters, pressionando preços e reduzindo disponibilidade para consumidores.",
+  "cards": [
+    {
+      "label": "Ponto central",
+      "value": "IA compete por DRAM, HBM e NAND",
+      "detail": "Datacenters pagam margens maiores e puxam prioridade industrial dos fabricantes."
+    },
+    {
+      "label": "Sinal forte de mercado",
+      "value": "Micron encerra Crucial",
+      "detail": "A marca consumer foi descontinuada para priorizar clientes estratégicos de datacenter e enterprise."
+    },
+    {
+      "label": "Impacto no consumidor",
+      "value": "RAM e SSD mais caros",
+      "detail": "Montagens gamer, notebooks e upgrades ficam mais caros ou com menos opções disponíveis."
+    }
+  ],
+  "charts": [
+    {
+      "id": "ddr5_examples",
+      "title": "Exemplos de aumento em kits DDR5",
+      "subtitle": "Casos citados em levantamento de preços com base em dados do PCPartPicker/Tom’s Hardware.",
+      "type": "groupedBar",
+      "unit": "US$",
+      "labels": ["Patriot DDR5-6000 CL30", "Corsair DDR5-6000 CL36"],
+      "series": [
+        {"name": "Preço antes", "data": [43.99, 100.0]},
+        {"name": "Preço depois", "data": [169.99, 439.0]}
+      ],
+      "sourceNote": "Tom’s Hardware publicou exemplos de kits DDR5 que saltaram de US$ 43,99 para US$ 169,99 e de cerca de US$ 100 para US$ 439 entre o fim de 2025 e início de 2026."
+    },
+    {
+      "id": "dram_inventory",
+      "title": "Queda do estoque médio de DRAM",
+      "subtitle": "Média aproximada dos intervalos reportados: fim de 2024, julho de 2025 e outubro de 2025.",
+      "type": "line",
+      "unit": "semanas",
+      "labels": ["Fim de 2024", "Jul/2025", "Out/2025"],
+      "series": [
+        {"name": "Estoque médio", "data": [15.0, 5.5, 3.0]}
+      ],
+      "sourceNote": "TrendForce/Reuters: estoques médios de DRAM caíram de 13–17 semanas no fim de 2024 para 3–8 em julho e 2–4 semanas em outubro de 2025."
+    },
+    {
+      "id": "ai_memory_per_chip",
+      "title": "Memória por acelerador de IA",
+      "subtitle": "Quanto mais memória por chip de IA, maior a pressão sobre HBM e DRAM avançada.",
+      "type": "bar",
+      "unit": "GB",
+      "labels": ["NVIDIA GB200", "Google Ironwood TPU", "AMD MI350"],
+      "series": [
+        {"name": "Memória por chip", "data": [192.0, 192.0, 288.0]}
+      ],
+      "sourceNote": "TrendForce noticiou 192 GB no NVIDIA GB200 e no Google Ironwood TPU; e 288 GB de HBM no AMD MI350."
+    },
+    {
+      "id": "consumer_price_example",
+      "title": "Exemplo de repasse no consumidor final",
+      "subtitle": "Módulo Framework DDR5 de 48 GB citado em notícia sobre reajustes de RAM.",
+      "type": "bar",
+      "unit": "US$",
+      "labels": ["Antes", "Depois"],
+      "series": [
+        {"name": "Módulo 48 GB", "data": [240.0, 620.0]}
+      ],
+      "sourceNote": "The Verge reportou aumento do módulo DDR5 de 48 GB da Framework de US$ 240 para US$ 620."
+    }
+  ],
+  "sources": [
+    {
+      "name": "PDF do projeto",
+      "url": "Projeto Ia Hardware Fontes.pdf",
+      "usage": "Tema, hipótese, fontes e visualizações esperadas."
+    },
+    {
+      "name": "Micron Investor Relations",
+      "url": "https://investors.micron.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business",
+      "usage": "Confirma encerramento da Crucial e justificativa relacionada à demanda de IA em datacenters."
+    },
+    {
+      "name": "TrendForce DRAM/HBM",
+      "url": "https://www.trendforce.com/research/dram",
+      "usage": "Base para mercado de DRAM, HBM, SSD e indicadores como preço, capacidade e consumo."
+    },
+    {
+      "name": "TrendForce News / Reuters",
+      "url": "https://www.trendforce.com/news/2025/12/04/news-micron-to-end-crucial-consumer-memory-by-feb-2026-redirects-supply-to-enterprise-amid-ai-surge/",
+      "usage": "Contexto sobre estoques de DRAM, demanda de hyperscalers e memória por acelerador de IA."
+    },
+    {
+      "name": "PCPartPicker / Tom’s Hardware",
+      "url": "https://www.tomshardware.com/pc-components/ram/ram-prices-show-signs-of-levelling-out-albeit-at-inflated-levels-some-modules-stabilizing-in-price-increases-on-more-performant-kits-tapering-off",
+      "usage": "Exemplos de variação de preços em kits DDR5."
+    },
+    {
+      "name": "Mercado Livre API",
+      "url": "https://developers.mercadolivre.com.br/pt_br/api-docs-pt-br",
+      "usage": "Endpoint opcional ao vivo para comparar preço atual no mercado brasileiro."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Fim de 2024",
+      "title": "Estoques de DRAM ainda relativamente confortáveis",
+      "text": "Relatos indicam 13 a 17 semanas de estoque médio."
+    },
+    {
+      "date": "2025",
+      "title": "IA acelera disputa por memória",
+      "text": "Hyperscalers e fabricantes de aceleradores ampliam contratos de HBM e DRAM para datacenters."
+    },
+    {
+      "date": "03/12/2025",
+      "title": "Micron anuncia saída da Crucial",
+      "text": "A empresa comunica que deixará o negócio consumer para priorizar clientes estratégicos."
+    },
+    {
+      "date": "Fev/2026",
+      "title": "Fim previsto dos envios Crucial consumer",
+      "text": "Produtos consumer deixam de ser enviados aos canais, reduzindo uma opção importante para upgrades de PC."
+    }
+  ],
+  "conclusions": [
+    "A IA não encarece apenas GPUs: ela pressiona memória, SSDs e a capacidade fabril que antes atendia PCs e notebooks.",
+    "HBM e enterprise DRAM geram maior prioridade por margem e contratos com datacenters, deslocando a oferta consumer.",
+    "Para o consumidor final, o efeito aparece como preço maior, menos promoções, menor estoque e builds de PC mais caros."
+  ]
+}
